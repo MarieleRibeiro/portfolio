@@ -1,14 +1,13 @@
-import { BrowserRouter, Switch, Route } from "react-router-dom";
+import { BrowserRouter, Switch, Route, Redirect } from "react-router-dom";
 
 import { Projects } from "./pages/Portfolio";
-import { About } from "./pages/About";
 
 export function Routes() {
   return (
     <BrowserRouter>
       <Switch>
         <Route path="/" exact component={Projects} />
-        <Route path="/about" component={About} />
+        <Redirect to="/" />
       </Switch>
     </BrowserRouter>
   );

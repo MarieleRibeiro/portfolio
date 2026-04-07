@@ -1,29 +1,33 @@
 import { FaGithub, FaLinkedin } from "react-icons/fa";
-import { Container, Contacts } from "./styles";
+import { FooterContainer, FooterText, FooterSocials } from "./styles";
 
-export function MediaContacts() {
+export function Footer() {
   return (
-    <Container>
-      <Contacts>
+    <FooterContainer>
+      <FooterText>
+        © 2026 — Feito com 💜 por <span>Mariele Ribeiro</span>
+      </FooterText>
+      <FooterSocials>
         <a
-          id="github"
           href="https://github.com/MarieleRibeiro"
           target="_blank"
           rel="noreferrer"
           aria-label="GitHub"
         >
-          <FaGithub size={24} />
+          <FaGithub />
         </a>
         <a
-          id="linkedin"
           href="https://www.linkedin.com/in/mariele-ribeiro/"
           target="_blank"
           rel="noreferrer"
           aria-label="LinkedIn"
         >
-          <FaLinkedin size={24} />
+          <FaLinkedin />
         </a>
-      </Contacts>
-    </Container>
+      </FooterSocials>
+    </FooterContainer>
   );
 }
+
+// Keep backwards compatibility
+export { Footer as MediaContacts };

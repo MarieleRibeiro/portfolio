@@ -1,40 +1,57 @@
 import styled from "styled-components";
 
-export const Container = styled.div`
-  width: 50%;
-  padding: 1rem 0;
+export const FooterContainer = styled.footer`
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
   display: flex;
-  justify-content: flex-start;
-  align-items: flex-start;
- 
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
 `;
 
-export const Contacts = styled.div`
+export const FooterText = styled.p`
+  font-size: 0.85rem;
+  color: #71717a;
+
+  span {
+    background: linear-gradient(135deg, #a78bfa, #22d3ee);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 600;
+  }
+`;
+
+export const FooterSocials = styled.div`
   display: flex;
-  gap: 2rem;
-  align-items: center;
+  gap: 1rem;
 
   a {
-    color: #fff;
-    transition: all 0.3s ease;
-    padding: 0.5rem;
+    width: 36px;
+    height: 36px;
     border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.06);
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: rgba(255, 255, 255, 0.1);
+    color: #71717a;
+    font-size: 1rem;
+    transition: all 0.3s ease;
 
     &:hover {
-      transform: translateY(-3px);
-      background-color: rgba(255, 255, 255, 0.2);
-    }
-
-    &#github:hover {
-      color: #6e5494;
-    }
-
-    &#linkedin:hover {
-      color: #0077b5;
+      color: #a78bfa;
+      background: rgba(139, 92, 246, 0.1);
+      border-color: rgba(139, 92, 246, 0.3);
+      transform: translateY(-2px);
     }
   }
 `;
