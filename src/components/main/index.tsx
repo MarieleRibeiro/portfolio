@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 import { FaGithub, FaLinkedin, FaEnvelope, FaExternalLinkAlt } from "react-icons/fa";
 import {
   SiReact,
@@ -43,8 +43,6 @@ import {
   ScrollIndicator,
   // About
   AboutSection,
-  AboutGrid,
-  AboutPhoto,
   AboutText,
   SectionTitle,
   SectionSubtitle,
@@ -117,8 +115,6 @@ const PROJECTS = [
 ];
 
 export function Main() {
-  const sectionsRef = useRef<HTMLDivElement[]>([]);
-
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
