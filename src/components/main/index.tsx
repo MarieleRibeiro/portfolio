@@ -91,7 +91,7 @@ const PROJECTS = [
       "Aplicação de conversão e transferência de moedas com integração de APIs de câmbio em tempo real. Interface responsiva e otimizada para uma experiência fluida.",
     image: projectMoney,
     tags: ["React", "TypeScript", "Styled Components", "Axios"],
-    liveUrl: "https://money-transfer-1nr8oed42-marieleribeiros-projects.vercel.app",
+    liveUrl: "https://transfercurrency.netlify.app/",
     repoUrl: "https://github.com/MarieleRibeiro/MoneyTransfer",
   },
   {
@@ -201,27 +201,27 @@ export function Main() {
           <SectionSubtitle>Conheça um pouco da minha história</SectionSubtitle>
         </div>
         <AboutText className="animate-on-scroll">
-            <p>
-              E aí! Sou a Mari 👋 — uma dev que descobriu na programação a melhor forma de 
-              unir criatividade com lógica. Tudo começou em 2020, quando alguém da família que já 
-              trabalhava na área me mostrou esse mundo. O que era curiosidade virou paixão, 
-              e a paixão virou carreira.
-            </p>
-            <p>
-              Sou daquelas que perde a noção do tempo ajustando um pixel, debugando um estado 
-              que não faz sentido, ou testando aquela animação "só mais uma vez". Pra mim, 
-              o melhor do front-end é ver o código ganhar vida na tela.
-            </p>
-            <p>
-              No dia a dia, trabalho com <strong>React</strong>, <strong>TypeScript</strong> e <strong>Next.js</strong> no 
-              web, e com <strong>Flutter</strong> no mobile — sempre buscando aquele equilíbrio 
-              entre um código limpo e uma interface que faça o usuário pensar "que bonito isso".
-            </p>
-            <p>
-              Quando não estou codando, provavelmente estou estudando algo novo, 
-              fuçando em algum projeto paralelo ou tomando aquele café que já é o quinto do dia ☕
-            </p>
-          </AboutText>
+          <p>
+            E aí! Sou a Mari 👋 — uma dev que descobriu na programação a melhor forma de
+            unir criatividade com lógica. Tudo começou em 2020, quando alguém da família que já
+            trabalhava na área me mostrou esse mundo. O que era curiosidade virou paixão,
+            e a paixão virou carreira.
+          </p>
+          <p>
+            Sou daquelas que perde a noção do tempo ajustando um pixel, debugando um estado
+            que não faz sentido, ou testando aquela animação "só mais uma vez". Pra mim,
+            o melhor do front-end é ver o código ganhar vida na tela.
+          </p>
+          <p>
+            No dia a dia, trabalho com <strong>React</strong>, <strong>TypeScript</strong> e <strong>Next.js</strong> no
+            web, e com <strong>Flutter</strong> no mobile — sempre buscando aquele equilíbrio
+            entre um código limpo e uma interface que faça o usuário pensar "que bonito isso".
+          </p>
+          <p>
+            Quando não estou codando, provavelmente estou estudando algo novo,
+            fuçando em algum projeto paralelo ou tomando aquele café que já é o quinto do dia ☕
+          </p>
+        </AboutText>
       </AboutSection>
 
       {/* ===== SKILLS ===== */}
