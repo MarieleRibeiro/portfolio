@@ -17,7 +17,7 @@ import {
 } from "react-icons/si";
 
 import photo from "../../assets/photo001.jpeg";
-import projectMoney from "../../assets/project01.01.png";
+import projectMoney from "../../assets/project_money_mockup.png";
 import projectCinebox from "../../assets/project_cinebox.png";
 import projectTechtaste from "../../assets/project_techtaste.png";
 
