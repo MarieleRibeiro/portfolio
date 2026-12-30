@@ -100,7 +100,7 @@ const PROJECTS = [
       "App de filmes com sistema de favoritos, busca inteligente, autenticação Google e integração com API TMDB. Arquitetura limpa com Riverpod.",
     image: projectCinebox,
     tags: ["Flutter", "Dart", "Riverpod", "TMDB API"],
-    liveUrl: "https://github.com/MarieleRibeiro/cineBox",
+    liveUrl: "https://mariele-cinebox-demo.netlify.app/",
     repoUrl: "https://github.com/MarieleRibeiro/cineBox",
   },
   {
@@ -109,7 +109,7 @@ const PROJECTS = [
       "Aplicativo de delivery de comida com navegação por categorias, carrinho de compras funcional e design moderno. Gerenciamento de estado com Provider.",
     image: projectTechtaste,
     tags: ["Flutter", "Dart", "Provider", "Clean Arch"],
-    liveUrl: "https://github.com/MarieleRibeiro/app-techTaste",
+    liveUrl: "https://mariele-techtaste-demo.netlify.app/",
     repoUrl: "https://github.com/MarieleRibeiro/app-techTaste",
   },
 ];
