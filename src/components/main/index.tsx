@@ -86,7 +86,7 @@ const SKILLS = [
 
 const PROJECTS = [
   {
-    name: "Money Transfer",
+    name: "PayFlow",
     description:
       "Aplicação de conversão e transferência de moedas com integração de APIs de câmbio em tempo real. Interface responsiva e otimizada para uma experiência fluida.",
     image: projectMoney,
